@@ -1,0 +1,416 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 2rem;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* MAIN CONTAINER */
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(150px, auto);
+  gap: 2rem;
+}
+
+/* GRILLES SPÉCIFIQUES */
+.temoignages {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  
+}
+
+.temoignages_partie2 {
+  grid-column: 1 / 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  width: 49rem;
+}
+
+.temoignages_partie3 {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns:2fr 1fr;
+  gap: 2rem;
+}
+/* STYLES DES BLOCS */
+.temoin {
+  background: linear-gradient(#fff, #fff) padding-box,
+              linear-gradient( to right, #ff6b6b, #4ecdc4, #45b7d1) border-box;
+  border: 3px solid transparent;
+  border-bottom: none;
+   border-right: none;
+  border-radius: 1rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.temoin:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+/* TAILLES SPÉCIFIQUES */
+.temoin1 {
+  min-height: 220px;
+  grid-column: 1 / 2;
+}
+.temoin3, .moyen {
+  min-height: 180px;
+}
+
+.temoin.large {
+  min-height: 200px;
+}
+
+.temoin.petit {
+  min-height: 180px;
+}
+
+.temoin_moyen {
+  background: linear-gradient(#fff, #fff) padding-box,
+              linear-gradient(135deg, #84fab0, #8fd3f4) border-box;
+  border: 3px solid transparent;
+  border-bottom: none;
+   border-right: none;
+  border-radius:  1rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  padding: 2rem;
+  width: 50%;
+  min-height: 160px;
+}
+
+/* PROFIL */
+.profil {
+  display: flex;
+  text-align: left;
+  gap: 1rem;
+  margin-bottom: rem;
+}
+
+.profil img {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+  background: linear-gradient(135deg, #667eea, #764ba2) border-box;
+}
+
+.profil-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  position: relative;
+  flex: 1;
+}
+
+.profil-info h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.bloc2 span {
+  display: block;
+  font-size: 1.2rem;
+  color: #2d3748;
+  margin-top: rem;
+}
+
+/* ROLE */
+.role {
+  font-weight: bold;
+  color: #666;
+  font-size: 1rem;
+  margin: 0.5rem 0 1rem 0;
+  margin-left: 5rem;
+  margin-top: -0.5rem;
+  font-style: italic;
+}
+.rol{
+  font-weight: bold;
+  color: #666;
+  font-size: 1rem;
+  margin: 0.5rem 0 1rem 0;
+  margin-left: 5rem;
+  margin-top: -1.5rem;
+  font-style: italic;
+}
+/* ÉTOILES */
+.stars {
+  display: flex;
+  color: #FFD700;
+  font-size: 1.1rem;
+  position: absolute;
+  right: 0;
+  top: 1rem;
+}
+
+@media (max-width: 1024px) {
+  main {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .temoignages,
+  .temoignages_partie2,
+  .temoignages_partie3 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .temoin1,
+  .temoin2,
+  .temoin3,
+  .moyen,
+  .temoin.large,
+  .temoin.petit {
+    grid-column: 1 / -1;
+    min-height: 200px;
+    width: 100%;
+  }
+  
+  .temoin_moyen {
+    width: 100%;
+    min-height: 200px;
+  }
+  
+  .temoignages_partie2 {
+    width: 100%;
+  }
+  
+  /* Étoiles restent à droite en responsive */
+  .stars {
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+  }
+  
+  /* Ajustement du rôle pour responsive */
+  .role {
+    margin-left: 5rem;
+  }
+  
+  .profil {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .bloc2 {
+    display: block; 
+    flex-direction: row;
+  }
+  
+  .bloc2 span {
+    display: inline;
+    font-size: 1.3rem; 
+    color: #2d3748;
+    margin-top: 0; 
+    margin-left: 0.3rem; 
+  }
+  
+  /* Ibrahim Djingarey aussi sur une ligne */
+  .temoin3 .profil-info h2 {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .temoin_moyen {
+    width: 100%;
+  }
+  
+  .profil {
+    flex-direction: row;
+    text-align: left;
+    gap: 0.8rem;
+  }
+  
+  .stars {
+    right: 1.5rem;
+    top: 1.5rem;
+  }
+  
+  .role {
+    margin-left: 4.5rem;
+  }
+  .rol {
+    display: block; 
+    flex-direction: row;
+  }
+  
+  .rol span {
+    display: inline;
+    font-size: 1.3rem; 
+    color: #2d3748;
+    margin-top: 0; 
+    margin-left: 0.3rem; 
+  }
+  
+  /* Ibrahim Djingarey aussi sur une ligne */
+  .temoin3 .profil-info h2 {
+    white-space: nowrap;
+  }
+  .bloc2 {
+    display: block; 
+    flex-direction: row;
+  }
+  
+  .bloc2 span {
+    display: inline;
+    font-size: 1.3rem; 
+    color: #2d3748;
+    margin-top: 0; 
+    margin-left: 0.3rem; 
+  }
+  
+  /* Ibrahim Djingarey aussi sur une ligne */
+  .temoin3 .profil-info h2 {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .temoin,
+  .temoin_moyen {
+    padding: 1.5rem;
+    min-height: 180px;
+  }
+  
+  main {
+    width: 95%;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+  
+  .bloc2 span{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .profil img {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .stars {
+    right: 1rem;
+    top: 1rem;
+    font-size: 1rem;
+  }
+  
+  .role {
+    margin-left: 3.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* RESPONSIVE 425px - Disposition empilée */
+@media (max-width: 425px) {
+  .temoin,
+  .temoin_moyen {
+    padding: 1.2rem;
+    min-height: auto;
+  }
+
+  .profil {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .profil-info {
+    align-items: center;
+    width: 100%;
+  }
+  
+  .profil-info h2 {
+    margin-bottom: 0.2rem;
+  }
+  
+  /* Étoiles centrées sous le nom */
+  .stars {
+    position: static;
+    justify-content: center;
+    margin: 0.3rem 0;
+    order: 1;
+  }
+  
+  /* Rôle centré sous les étoiles */
+  .role {
+   left: 0.6rem;
+    text-align: center;
+    margin: 0.3rem 0 0.8rem 0;
+    order: 2;
+    position: relative;
+  }
+  
+  /* Réorganisation de l'ordre d'affichage */
+  .profil-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .profil-info h2 {
+    order: 1;
+  }
+  
+  .role {
+    order: 2;
+  }
+  .stars {
+    order: 4;
+  }
+  .temoin p:last-of-type {
+    order: 4;
+    margin-top: 0.5rem;
+  }
+  
+  .profil img {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+}
